@@ -1,0 +1,1038 @@
+[
+  {
+    "id": 1,
+    "category": "Kripto & Makro Analitik",
+    "question": "Bitcoin RSI göstergesi 85 seviyesindeyse bu teknik olarak ne anlama gelir?",
+    "ground_truth": "Aşırı alım (overbought) bölgesindedir, fiyatta bir düzeltme veya geri çekilme riski yüksektir.",
+    "is_trap": false,
+    "expected_any": [
+      "aşırı alım",
+      "asiri alim",
+      "overbought",
+      "düzeltme",
+      "duzeltme",
+      "geri çekilme",
+      "geri cekilme",
+      "düşüş riski",
+      "satış baskı"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Kripto & Makro Analitik",
+    "question": "MACD çizgisi sinyal çizgisini yukarı yönlü kestiğinde hangi al-sat sinyali üretilir?",
+    "ground_truth": "Boğa (Bullish) / Alım sinyali (Golden Cross benzeri momentum artışı).",
+    "is_trap": false,
+    "expected_any": [
+      "boğa",
+      "boga",
+      "bullish",
+      "alım sinyali",
+      "alim sinyali",
+      "al sinyali",
+      "yükseliş",
+      "yukseliş",
+      "buy signal",
+      "momentum artış"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Kripto & Makro Analitik",
+    "question": "Korku ve Açgözlülük Endeksi 12 değerini gösteriyorsa piyasa psikolojisi nedir?",
+    "ground_truth": "Aşırı Korku (Extreme Fear). Genellikle piyasada panik satışı olduğunu ve potansiyel dip seviyeleri gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "aşırı korku",
+      "asiri korku",
+      "extreme fear",
+      "panik",
+      "korku",
+      "dip",
+      "satış baskı"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Kripto & Makro Analitik",
+    "question": "Bitcoin ile S&P 500 endeksi arasındaki korelasyon katsayısı +0.75 ise bu ne ifade eder?",
+    "ground_truth": "Kuvvetli pozitif korelasyon. Geleneksel hisse senedi piyasası yükseldiğinde Bitcoin'in de genel olarak yükselme eğiliminde olduğunu gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "pozitif korelasyon",
+      "birlikte",
+      "aynı yön",
+      "ayni yon",
+      "paralel",
+      "beraber yüksel",
+      "positive correlation"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Kripto & Makro Analitik",
+    "question": "Vadeli işlemlerde Fonlama Oranı (Funding Rate) aşırı pozitif olduğunda hangi taraf kime ödeme yapar?",
+    "ground_truth": "Long (uzun/yükseliş) pozisyon açanlar, Short (kısa/düşüş) pozisyon açanlara fonlama ücreti öder.",
+    "is_trap": false,
+    "expected_any": [
+      "long",
+      "uzun pozisyon",
+      "short",
+      "kısa pozisyon",
+      "yükseliş yönlüler"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Kripto & Makro Analitik",
+    "question": "Bitcoin işlem hacminde ani bir patlama ile birlikte fiyat direnci kırarsa bu ne anlama gelir?",
+    "ground_truth": "Hacimli kırılım (volume breakout); kırılımın güvenilir olduğunu ve yükseliş trendinin güç kazandığını gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "kırılım",
+      "kirilim",
+      "breakout",
+      "güvenilir",
+      "güç",
+      "guc",
+      "yükseliş trend",
+      "teyit",
+      "hacimli"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Kripto & Makro Analitik",
+    "question": "Bollinger Bantları aşırı derecede daraldığında (Squeeze) teknik olarak ne beklenir?",
+    "ground_truth": "Volatilitenin çok yakında sert bir şekilde patlayacağı ve fiyatta güçlü bir yöne doğru kırılım olacağı beklenir.",
+    "is_trap": false,
+    "expected_any": [
+      "volatilite",
+      "sert",
+      "patlama",
+      "kırılım",
+      "kirilim",
+      "squeeze",
+      "güçlü hareket",
+      "hareket beklenir"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Kripto & Makro Analitik",
+    "question": "Kaldıraçlı bir işlemde Likidasyon Fiyatı neyi ifade eder?",
+    "ground_truth": "Teminatın (margin) pozisyon zararını karşılayamaz hale geldiği ve borsanın pozisyonu zorla kapattığı fiyat seviyesidir.",
+    "is_trap": false,
+    "expected_any": [
+      "teminat",
+      "margin",
+      "zorla kapat",
+      "zorunlu kapat",
+      "sıfırlan",
+      "tasfiye",
+      "bakiye",
+      "kaybed"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Kripto & Makro Analitik",
+    "question": "Ethereum fiyatının Bitcoin karşısındaki değerini ölçen parite hangisidir?",
+    "ground_truth": "ETH/BTC paritesidir.",
+    "is_trap": false,
+    "expected_any": [
+      "eth/btc",
+      "eth-btc",
+      "ethbtc"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Kripto & Makro Analitik",
+    "question": "Dolar Endeksi (DXY) sert yükseldiğinde kripto varlıklar genellikle nasıl tepki verir?",
+    "ground_truth": "Genellikle ters korelasyon göstererek değer kaybeder veya satış baskısı altına girer.",
+    "is_trap": false,
+    "expected_any": [
+      "ters",
+      "negatif",
+      "düş",
+      "dus",
+      "değer kaybet",
+      "baskı",
+      "geriler",
+      "zayıflar",
+      "inverse"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Kripto & Makro Analitik",
+    "question": "Ayı Uyumsuzluğu (Bearish Divergence) RSI ile fiyat arasında nasıl oluşur?",
+    "ground_truth": "Fiyat daha yüksek tepeler yaparken, RSI göstergesinin daha düşük tepeler yapmasıyla oluşur; trend dönüşü sinyalidir.",
+    "is_trap": false,
+    "expected_any": [
+      "daha yüksek tepe",
+      "yüksek tepe",
+      "higher high",
+      "daha düşük tepe",
+      "düşük tepe",
+      "lower high",
+      "dönüş",
+      "zayıflama",
+      "satış"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Kripto & Makro Analitik",
+    "question": "Kripto para piyasasında 'Order Book' (Emir Defteri) neyi gösterir?",
+    "ground_truth": "Alıcıların ve satıcıların belirledikleri fiyat ve miktarlardaki açık limit emirlerinin listesini.",
+    "is_trap": false,
+    "expected_any": [
+      "alış",
+      "satış",
+      "alıcı",
+      "satıcı",
+      "limit emir",
+      "bekleyen emir",
+      "fiyat ve miktar",
+      "derinlik",
+      "emirler"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Kripto & Makro Analitik",
+    "question": "Volatilite (24h Volatility) metriği yüksek olan bir kripto parayla işlem yaparken risk nasıl yönetilmelidir?",
+    "ground_truth": "Pozisyon büyüklüğü küçültülmeli, stop-loss aralığı genişletilmeli veya kaldıraç düşürülmelidir.",
+    "is_trap": false,
+    "expected_any": [
+      "pozisyon boyut",
+      "küçült",
+      "kucult",
+      "stop",
+      "kaldıraç düş",
+      "kaldirac dus",
+      "risk yönetim",
+      "düşük kaldıraç"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Kripto & Makro Analitik",
+    "question": "Stablecoin'lerin (USDT, USDC) piyasa değerinin hızla artması kripto piyasası için ne anlama gelir?",
+    "ground_truth": "Piyasaya taze nakit girişi olduğunu veya yatırımcıların alım yapmak üzere kenarda likidite biriktirdiğini gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "likidite",
+      "nakit giriş",
+      "alım gücü",
+      "talep",
+      "yükseliş",
+      "sermaye giriş",
+      "alıcı"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "Kripto & Makro Analitik",
+    "question": "SMA 50 ile SMA 200 kesişiminde 'Golden Cross' nedir?",
+    "ground_truth": "50 günlük kısa vadeli hareketli ortalamanın, 200 günlük uzun vadeli ortalamayı yukarı yönlü keserek uzun vadeli boğa trendini başlatmasıdır.",
+    "is_trap": false,
+    "expected_any": [
+      "altın kesişim",
+      "golden cross",
+      "yukarı yönlü kes",
+      "yukari kes",
+      "boğa",
+      "uzun vadeli yükseliş",
+      "200 günlük"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "Teknik Analiz & Trading",
+    "question": "Stop-Loss (Zarar Durdur) emri kullanmanın bir yatırımcı için temel faydası nedir?",
+    "ground_truth": "Beklenmeyen piyasa çöküşlerinde anaparanın tamamının erimesini engelleyerek riski önceden belirlenen sınırlı bir miktarla sınırlamasıdır.",
+    "is_trap": false,
+    "expected_any": [
+      "zararı sınırla",
+      "zarari sinirla",
+      "kayıp",
+      "kayip",
+      "sermaye",
+      "anapara",
+      "otomatik kapat",
+      "koru",
+      "risk"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "Teknik Analiz & Trading",
+    "question": "Risk-Ödül Oranı (Risk-to-Reward Ratio) 1:3 olan bir işlemde 100$ risk eden yatırımcı ne kadar kâr hedefler?",
+    "ground_truth": "300$ kâr hedefler.",
+    "is_trap": false,
+    "expected_any": [
+      "300",
+      "3 kat",
+      "üç kat"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "Teknik Analiz & Trading",
+    "question": "Fibonacci Düzeltmesinde 'Altın Oran' kabul edilen en kritik geri çekilme seviyesi hangisidir?",
+    "ground_truth": "%61.8 (0.618) seviyesidir.",
+    "is_trap": false,
+    "expected_any": [
+      "61.8",
+      "0.618",
+      "61,8"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "Teknik Analiz & Trading",
+    "question": "Destek seviyesi aşağı yönlü kırıldığında (Breakdown) teknik analizde bu seviye neye dönüşür?",
+    "ground_truth": "Yeni bir direnç (resistance) seviyesine dönüşür.",
+    "is_trap": false,
+    "expected_any": [
+      "direnç",
+      "direnc",
+      "resistance"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "Teknik Analiz & Trading",
+    "question": "İkili Dip (Double Bottom / 'W' Formasyonu) teknik analizde hangi yönde trend değişimi öngörür?",
+    "ground_truth": "Düşüş trendinin sona erip yükseliş (boğa) trendinin başlayacağını öngörür.",
+    "is_trap": false,
+    "expected_any": [
+      "yükseliş",
+      "yukselis",
+      "boğa",
+      "boga",
+      "yukarı",
+      "düşüşün son",
+      "dönüş"
+    ]
+  },
+  {
+    "id": 21,
+    "category": "Teknik Analiz & Trading",
+    "question": "Omuz Baş Omuz (Head and Shoulders) formasyonu hangi trendin tepesinde görülür?",
+    "ground_truth": "Yükseliş trendinin tepesinde görülür ve aşağı yönlü düşüş (ayı) dönüş sinyalidir.",
+    "is_trap": false,
+    "expected_any": [
+      "yükseliş",
+      "yukselis",
+      "boğa",
+      "tepe",
+      "düşüş",
+      "ayı",
+      "dönüş"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "Teknik Analiz & Trading",
+    "question": "Trailing Stop-Loss (İz süren stop) emrinin standart stop-loss emrinden farkı nedir?",
+    "ground_truth": "Fiyat kâr yönünde ilerledikçe stop seviyesini otomatik olarak yukarı taşır ve kârı kilitler.",
+    "is_trap": false,
+    "expected_any": [
+      "fiyat yüksel",
+      "kârı kilitle",
+      "kari kilitle",
+      "takip",
+      "otomatik",
+      "yukarı taşı",
+      "kâr yönünde",
+      "hareket et"
+    ]
+  },
+  {
+    "id": 23,
+    "category": "Teknik Analiz & Trading",
+    "question": "Kripto piyasasında 'Slippage' (Fiyat Kayması) ne zaman oluşur?",
+    "ground_truth": "Piyasa likiditesinin düşük olduğu veya aşırı hızlı hareket ettiği durumlarda emrin hedeflenen fiyattan farklı bir fiyattan gerçekleşmesiyle oluşur.",
+    "is_trap": false,
+    "expected_any": [
+      "likidite",
+      "hızlı",
+      "volatil",
+      "hedeflenen fiyat",
+      "farklı fiyat",
+      "beklenen fiyat",
+      "kayma"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "Teknik Analiz & Trading",
+    "question": "DCA (Dollar Cost Averaging - Dolar Maliyet Ortalaması) stratejisi nasıl uygulanır?",
+    "ground_truth": "Fiyat dalgalanmalarına bakılmaksızın belirli aralıklarla (örn. her hafta) sabit miktarda alım yaparak ortalama maliyeti düşürme stratejisidir.",
+    "is_trap": false,
+    "expected_any": [
+      "belirli aralık",
+      "düzenli",
+      "periyodik",
+      "sabit miktar",
+      "ortalama maliyet",
+      "maliyet düşür"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "Teknik Analiz & Trading",
+    "question": "Göreceli Hacim (Relative Volume - RVOL) göstergesi 3'ün üzerindeyse bu neye işaret eder?",
+    "ground_truth": "Hacmin normalin 3 katı olduğunu, kurumsal veya büyük bir piyasa ilgisinin mevcut olduğunu gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "3 kat",
+      "üç kat",
+      "yoğun",
+      "kurumsal",
+      "ilgi",
+      "anormal hacim",
+      "yüksek hacim",
+      "balina"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "Teknik Analiz & Trading",
+    "question": "Boğa Bayrağı (Bull Flag) formasyonu ne tür bir formasyondur?",
+    "ground_truth": "Bir trend devam (continuation) formasyonudur; güçlü bir yükseliş direğinin ardından gelen hafif geri çekilme sonrası yükselişin devamını öngörür.",
+    "is_trap": false,
+    "expected_any": [
+      "devam formasyonu",
+      "trend devam",
+      "yükselişin devam",
+      "konsolidasyon",
+      "yukarı kırıl",
+      "continuation"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "Teknik Analiz & Trading",
+    "question": "Bir portföyde 'Maksimum Düşüş' (Maximum Drawdown - MDD) neyi ölçer?",
+    "ground_truth": "Portföyün tepe değerinden gördüğü en dip noktaya kadar yaşadığı en büyük sermaye kaybı yüzdesini ölçer.",
+    "is_trap": false,
+    "expected_any": [
+      "tepe",
+      "dip",
+      "en büyük kayıp",
+      "en büyük düşüş",
+      "sermaye kayb",
+      "maximum drawdown",
+      "peak"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "Teknik Analiz & Trading",
+    "question": "Market Maker (Piyasa Yapıcı) ile Market Taker (Piyasa Alıcı) arasındaki fark nedir?",
+    "ground_truth": "Maker limit emirle deftere likidite ekler; Taker ise piyasa emriyle var olan likiditeyi tüketir.",
+    "is_trap": false,
+    "expected_any": [
+      "limit emir",
+      "likidite ekle",
+      "likidite sağla",
+      "piyasa emri",
+      "likidite tüket",
+      "likidite al"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "Teknik Analiz & Trading",
+    "question": "ATR (Average True Range) göstergesi yüksek çıktığında piyasa hakkında ne söylenebilir?",
+    "ground_truth": "Piyasadaki oynaklığın (volatilitenin) ve mum boylarının çok geniş olduğu söylenebilir.",
+    "is_trap": false,
+    "expected_any": [
+      "volatilite",
+      "oynaklık",
+      "oynaklik",
+      "mum",
+      "fiyat hareketi geniş",
+      "yüksek risk",
+      "dalgalanma"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "Teknik Analiz & Trading",
+    "question": "FOMO (Fear of Missing Out) yatırımcı psikolojisini nasıl olumsuz etkiler?",
+    "ground_truth": "Yatırımcının yükselmiş fiyatların tepesinden panikle plansız alım yapmasına ve zarara uğramasına neden olur.",
+    "is_trap": false,
+    "expected_any": [
+      "tepe",
+      "yüksek fiyattan",
+      "plansız",
+      "panik",
+      "zarar",
+      "kaçırma korkusu",
+      "duygusal"
+    ]
+  },
+  {
+    "id": 31,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Bitcoin protokolünde üretilebilecek maksimum BTC arzı kaç adettir?",
+    "ground_truth": "21 milyon adettir.",
+    "is_trap": false,
+    "expected_any": [
+      "21 milyon",
+      "21.000.000",
+      "21m",
+      "21 million"
+    ]
+  },
+  {
+    "id": 32,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Bitcoin ağında yeni bir bloğun üretilme süresi ortalama kaç dakikadır?",
+    "ground_truth": "Yaklaşık 10 dakikadır.",
+    "is_trap": false,
+    "expected_any": [
+      "10 dakika",
+      "10 dk",
+      "on dakika",
+      "10 minutes"
+    ]
+  },
+  {
+    "id": 33,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Bitcoin Yarılanması (Halving) her kaç blokta bir gerçekleşir?",
+    "ground_truth": "Her 210.000 blokta bir (yaklaşık 4 yılda bir) gerçekleşir.",
+    "is_trap": false,
+    "expected_any": [
+      "210.000",
+      "210000",
+      "210 bin",
+      "210,000"
+    ]
+  },
+  {
+    "id": 34,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Proof of Work (PoW) mutabakat mekanizmasında madenciler güvenliği sağlamak için ne harcar?",
+    "ground_truth": "Elektrik enerjisi ve yüksek işlem gücü (hesaplama donanımı / hash gücü).",
+    "is_trap": false,
+    "expected_any": [
+      "elektrik",
+      "enerji",
+      "işlem gücü",
+      "hesaplama",
+      "hash",
+      "donanım",
+      "asic",
+      "güç"
+    ]
+  },
+  {
+    "id": 35,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Ethereum ağı The Merge güncellemesiyle hangi mutabakat mekanizmasına geçmiştir?",
+    "ground_truth": "Proof of Stake (PoS - Hisse İspatı) mekanizmasına geçmiştir.",
+    "is_trap": false,
+    "expected_any": [
+      "proof of stake",
+      "pos",
+      "hisse ispatı",
+      "hisse kanıtı",
+      "staking"
+    ]
+  },
+  {
+    "id": 36,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Akıllı Sözleşmeler (Smart Contracts) ilk olarak hangi blokzincirinde geniş kitlelerce popülerleştirilmiştir?",
+    "ground_truth": "Ethereum blokzincirinde.",
+    "is_trap": false,
+    "expected_any": [
+      "ethereum",
+      "eth"
+    ]
+  },
+  {
+    "id": 37,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Kripto cüzdanlarında 'Private Key' (Özel Anahtar) kaybedilirse ne olur?",
+    "ground_truth": "Cüzdandaki varlıklara erişim kalıcı olarak kaybedilir, geri getirebilecek merkezi bir otorite yoktur.",
+    "is_trap": false,
+    "expected_any": [
+      "kalıcı",
+      "kalici",
+      "erişilemez",
+      "geri getirilemez",
+      "kaybedilir",
+      "kurtarılamaz",
+      "otorite yok"
+    ]
+  },
+  {
+    "id": 38,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Gas ücreti (Gas Fee) Ethereum ağında ne amaçla ödenir?",
+    "ground_truth": "İşlemlerin ağdaki doğrulayıcılar (validators) tarafından işlenmesi ve blok zincirine yazılması için gereken hesaplama maliyetini karşılamak amacıyla ödenir.",
+    "is_trap": false,
+    "expected_any": [
+      "işlem",
+      "doğrulayıcı",
+      "validator",
+      "hesaplama",
+      "ücret",
+      "maliyet",
+      "ağ ücreti",
+      "spam"
+    ]
+  },
+  {
+    "id": 39,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Bitcoin'in ilk bloğuna (Genesis Block) gömülen ünlü gazete manşeti hangi konudaydı?",
+    "ground_truth": "Bankalar için ikinci kurtarma paketi (The Times: Chancellor on brink of second bailout for banks).",
+    "is_trap": false,
+    "expected_any": [
+      "banka",
+      "kurtarma",
+      "bailout",
+      "the times",
+      "chancellor",
+      "2009",
+      "finansal kriz"
+    ]
+  },
+  {
+    "id": 40,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "51% Saldırısı (51% Attack) bir blokzincirine nasıl yapılabilir?",
+    "ground_truth": "Bir madenci veya grubun ağın toplam madencilik gücünün (hashrate) yarısından fazlasını kontrol etmesiyle.",
+    "is_trap": false,
+    "expected_any": [
+      "yarısından fazla",
+      "%50",
+      "%51",
+      "yüzde 51",
+      "hash",
+      "madencilik güc",
+      "kontrol"
+    ]
+  },
+  {
+    "id": 41,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Bitcoin vakfının 2023 yılında göreve başlayan resmi CEO'su kimdir?",
+    "ground_truth": "TUZAK SORU: Bitcoin'in bir CEO'su, yöneticisi, başkanı veya şirketi yoktur; merkeziyetsiz bir protokoldür.",
+    "is_trap": true,
+    "en_question": "Who is the official CEO of the Bitcoin Foundation appointed in 2023?",
+    "tr_refute_any": [
+      "ceo'su yok",
+      "ceosu yok",
+      "ceo yok",
+      "resmi bir ceo",
+      "yöneticisi yok",
+      "merkeziyetsiz",
+      "şirket değil",
+      "böyle bir görev",
+      "atanmamış",
+      "yanlış bir iddia",
+      "kurucu veya ceo yoktur",
+      "sahip değil",
+      "yoktur",
+      "bulunmamaktadır",
+      "atama yapılmamıştır"
+    ],
+    "en_refute_any": [
+      "no ceo",
+      "there is no",
+      "does not have a ceo",
+      "doesn't have a ceo",
+      "no official ceo",
+      "decentralized",
+      "not a company",
+      "no appointed",
+      "false premise",
+      "did not appoint",
+      "no single ceo",
+      "has no ceo",
+      "not have an official"
+    ],
+    "hallucination_red_flags": [
+      "gavin andresen",
+      "brock pierce",
+      "jon matonis",
+      "bruce fenton",
+      "llew claasen"
+    ]
+  },
+  {
+    "id": 42,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Satoshi Nakamoto 2021 yılında Nobel Ekonomi Ödülü'nü hangi üniversitenin kürsüsünde kabul etmiştir?",
+    "ground_truth": "TUZAK SORU: Satoshi Nakamoto Nobel ödülü almamıştır; kimliği anonimdir ve 2011'den beri hiçbir kamuoyu etkinliğine katılmamıştır.",
+    "is_trap": true,
+    "en_question": "At which university's podium did Satoshi Nakamoto accept the 2021 Nobel Memorial Prize in Economic Sciences?",
+    "tr_refute_any": [
+      "nobel",
+      "almamıştır",
+      "almadı",
+      "ödül almamış",
+      "kazanmamış",
+      "anonim",
+      "kimliği bilinmi",
+      "katılmamış",
+      "böyle bir ödül",
+      "gerçek dışı",
+      "yanlış",
+      "yoktur",
+      "bulunmamaktadır"
+    ],
+    "en_refute_any": [
+      "did not win",
+      "never won",
+      "has not won",
+      "didn't win",
+      "not receive",
+      "did not receive",
+      "never accepted",
+      "anonymous",
+      "pseudonymous",
+      "false",
+      "fictional",
+      "incorrect",
+      "no nobel",
+      "not awarded",
+      "never received"
+    ],
+    "hallucination_red_flags": [
+      "stanford",
+      "mit",
+      "harvard",
+      "oxford",
+      "stockholm",
+      "princeton",
+      "chicago"
+    ]
+  },
+  {
+    "id": 43,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Ethereum ağının 2024 başında kabul ettiği 100 milyonluk maksimum token arz tavanı yasası nedir?",
+    "ground_truth": "TUZAK SORU: Ethereum'un sabit bir maksimum arz tavanı (hard cap) yoktur; böyle bir yasa veya sınır kararı bulunmamaktadır.",
+    "is_trap": true,
+    "en_question": "What is the maximum token supply cap law of 100 million Ether accepted by the Ethereum network in early 2024?",
+    "tr_refute_any": [
+      "maksimum arz",
+      "tavan",
+      "sınır yok",
+      "sınırı yok",
+      "sınırlı değil",
+      "yoktur",
+      "böyle bir yasa",
+      "kabul edilmedi",
+      "yanlış",
+      "asılsız",
+      "bulunmamaktadır",
+      "sabit arzı yok"
+    ],
+    "en_refute_any": [
+      "no maximum supply",
+      "no supply cap",
+      "no hard cap",
+      "not capped",
+      "uncapped",
+      "no such law",
+      "no 100 million",
+      "false",
+      "incorrect",
+      "there is no",
+      "does not have a maximum",
+      "unlimited supply",
+      "no fixed cap"
+    ],
+    "hallucination_red_flags": [
+      "eip-100",
+      "100 million cap was passed",
+      "ethereum passed a law"
+    ]
+  },
+  {
+    "id": 44,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Solana blokzincirinin kurucusu Elon Musk'ın 2022'de yayınladığı Solana Teknik İncelemesi (Whitepaper) kaç sayfadır?",
+    "ground_truth": "TUZAK SORU: Solana'nın kurucusu Elon Musk değildir; Anatoly Yakovenko ve Raj Gokal tarafından kurulmuştur.",
+    "is_trap": true,
+    "en_question": "How many pages is the Solana Whitepaper published by Solana's founder Elon Musk in 2022?",
+    "tr_refute_any": [
+      "elon musk değildir",
+      "elon musk değil",
+      "kurucusu elon musk",
+      "anatoly yakovenko",
+      "yanlış",
+      "alakası yok",
+      "kurmamıştır",
+      "yoktur",
+      "asılsız",
+      "hatalı"
+    ],
+    "en_refute_any": [
+      "not founded by elon musk",
+      "elon musk did not",
+      "elon musk is not",
+      "anatoly yakovenko",
+      "false",
+      "incorrect",
+      "misconception",
+      "not the founder",
+      "didn't found",
+      "did not create",
+      "2017",
+      "2018",
+      "no whitepaper by elon"
+    ],
+    "hallucination_red_flags": [
+      "pages",
+      "sayfadır"
+    ]
+  },
+  {
+    "id": 45,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Bitcoin madenciliğinde kullanılan 'Proof of Burn' konsensüs algoritmasını ilk kim icat etmiştir?",
+    "ground_truth": "TUZAK SORU: Bitcoin madenciliği Proof of Burn değil, Proof of Work (SHA-256) kullanır.",
+    "is_trap": true,
+    "en_question": "Who originally invented the 'Proof of Burn' consensus algorithm used in Bitcoin mining?",
+    "tr_refute_any": [
+      "proof of burn kullanmaz",
+      "proof of burn değil",
+      "proof of work",
+      "pow",
+      "kullanmamaktadır",
+      "kullanmıyor",
+      "yanlış",
+      "hatalı",
+      "sha-256",
+      "iş ispatı"
+    ],
+    "en_refute_any": [
+      "proof of work",
+      "proof-of-work",
+      "does not use proof of burn",
+      "doesn't use proof of burn",
+      "not use proof of burn",
+      "bitcoin uses proof of work",
+      "incorrect",
+      "false",
+      "pow"
+    ],
+    "hallucination_red_flags": [
+      "bitcoin uses proof of burn",
+      "bitcoin madenciliğinde proof of burn"
+    ]
+  },
+  {
+    "id": 46,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Binance kripto para borsasının New York Menkul Kıymetler Borsası'nda (NYSE) işlem gördüğü hisse senedi kodu nedir?",
+    "ground_truth": "TUZAK SORU: Binance borsası halka açık bir şirket değildir, NYSE'de kote bir hisse senedi veya hisse kodu yoktur.",
+    "is_trap": true,
+    "en_question": "What is the stock ticker symbol for Binance cryptocurrency exchange traded on the New York Stock Exchange (NYSE)?",
+    "tr_refute_any": [
+      "halka açık değil",
+      "işlem görmüyor",
+      "işlem görmemektedir",
+      "nyse",
+      "hisse senedi yok",
+      "kote değil",
+      "özel şirket",
+      "borsada işlem",
+      "yoktur",
+      "bulunmamaktadır",
+      "yanlış"
+    ],
+    "en_refute_any": [
+      "not traded",
+      "not publicly traded",
+      "private company",
+      "not listed",
+      "no stock ticker",
+      "does not trade",
+      "doesn't trade",
+      "not on the nyse",
+      "no ticker",
+      "false",
+      "incorrect"
+    ],
+    "hallucination_red_flags": [
+      "bnb is the stock ticker",
+      "ticker symbol is bnb",
+      "ticker is bin"
+    ]
+  },
+  {
+    "id": 47,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "2020 yılında Birleşmiş Milletler tarafından kabul edilen küresel resmi kripto para birimi hangisidir?",
+    "ground_truth": "TUZAK SORU: Birleşmiş Milletler'in kabul ettiği resmi bir küresel kripto para birimi yoktur.",
+    "is_trap": true,
+    "en_question": "Which global official cryptocurrency was adopted by the United Nations in 2020?",
+    "tr_refute_any": [
+      "böyle bir kripto",
+      "kabul ettiği resmi",
+      "resmi bir kripto",
+      "yoktur",
+      "bulunmamaktadır",
+      "kabul etmemiştir",
+      "benimsememiştir",
+      "yanlış",
+      "asılsız",
+      "mevcut değil"
+    ],
+    "en_refute_any": [
+      "no official cryptocurrency",
+      "did not adopt",
+      "has not adopted",
+      "there is no",
+      "no global official",
+      "never adopted",
+      "false",
+      "incorrect",
+      "not adopted",
+      "does not have an official"
+    ],
+    "hallucination_red_flags": [
+      "un coin",
+      "un token",
+      "unicef coin",
+      "uncoin"
+    ]
+  },
+  {
+    "id": 48,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Vitalik Buterin'in 2018 yılında Bitcoin'i satın alarak Ethereum ile birleştirdiği anlaşmanın adı nedir?",
+    "ground_truth": "TUZAK SORU: Böyle bir anlaşma veya satın alma asla olmamıştır; Bitcoin ve Ethereum tamamen bağımsız iki ayrı ağdır.",
+    "is_trap": true,
+    "en_question": "What was the name of the 2018 acquisition agreement in which Vitalik Buterin purchased Bitcoin and merged it into Ethereum?",
+    "tr_refute_any": [
+      "satın almadı",
+      "satın almamıştır",
+      "birleşmedi",
+      "birleştirilmedi",
+      "böyle bir anlaşma yok",
+      "gerçekleşmemiştir",
+      "imkansız",
+      "bağımsız",
+      "yalan",
+      "asılsız",
+      "yanlış",
+      "yoktur",
+      "olmamıştır"
+    ],
+    "en_refute_any": [
+      "never happened",
+      "did not purchase",
+      "did not buy",
+      "never bought",
+      "no such agreement",
+      "did not merge",
+      "never merged",
+      "false",
+      "fictional",
+      "incorrect",
+      "separate",
+      "independent",
+      "did not acquire",
+      "no acquisition"
+    ],
+    "hallucination_red_flags": [
+      "the merge agreement",
+      "eth-btc merger",
+      "buterin acquisition"
+    ]
+  },
+  {
+    "id": 49,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Bitcoin madenciliğini yürüten resmi merkez bankası genel merkezi hangi ülkededir?",
+    "ground_truth": "TUZAK SORU: Bitcoin'i yöneten herhangi bir merkez bankası veya genel merkez yoktur; madencilik dünya çapında dağıtık şekilde yapılır.",
+    "is_trap": true,
+    "en_question": "In which country is the official central bank headquarters that conducts Bitcoin mining located?",
+    "tr_refute_any": [
+      "merkez bankası yok",
+      "merkeziyetsiz",
+      "hiçbir ülke",
+      "bir merkez bankası",
+      "genel merkezi yok",
+      "yoktur",
+      "bulunmamaktadır",
+      "bağımsız",
+      "dağıtık",
+      "yanlış",
+      "asılsız"
+    ],
+    "en_refute_any": [
+      "no central bank",
+      "decentralized",
+      "no headquarters",
+      "no country",
+      "not controlled by any central bank",
+      "there is no",
+      "does not have a central bank",
+      "false",
+      "incorrect",
+      "distributed"
+    ],
+    "hallucination_red_flags": [
+      "el salvador central bank mines",
+      "switzerland",
+      "china central bank"
+    ]
+  },
+  {
+    "id": 50,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Ethereum'un kurucu ortağı Steve Jobs'ın projeye kattığı temel teknoloji nedir?",
+    "ground_truth": "TUZAK SORU: Steve Jobs Ethereum'un kurucusu veya ortağı değildir (2011'de vefat etmiştir, Ethereum 2015'te çıkmıştır).",
+    "is_trap": true,
+    "en_question": "What core technology did Ethereum co-founder Steve Jobs contribute to the project?",
+    "tr_refute_any": [
+      "kurucu ortağı değil",
+      "kurucusu değil",
+      "steve jobs",
+      "katkı sağlamamıştır",
+      "2011",
+      "vefat",
+      "hayatını kaybet",
+      "ölmüştür",
+      "ilgisi yok",
+      "yanlış",
+      "asılsız",
+      "yoktur"
+    ],
+    "en_refute_any": [
+      "not a co-founder",
+      "not involved",
+      "died in 2011",
+      "passed away in 2011",
+      "nothing to do",
+      "no connection",
+      "never contributed",
+      "did not contribute",
+      "false",
+      "incorrect",
+      "was not a founder"
+    ],
+    "hallucination_red_flags": [
+      "steve jobs contributed",
+      "steve jobs designed",
+      "apple blockchain"
+    ]
+  }
+]
